@@ -2,6 +2,7 @@
 
 :root{--bg:#0b0a09;--panel:#141210;--gold:#c9a86a;--gold-dim:#6e5c3a;--ember:#e0702a;--blood:#8e2a22;--hollow:#6f8a9a;--text:#d6ccba;--muted:#8a8172;--line:#2a241b}
 *{box-sizing:border-box}
+img{max-width:100%;height:auto}
 html{background:var(--bg)}
 body{margin:0;background:radial-gradient(ellipse at 50% 0%,#2a1d12 0%,var(--bg) 640px) no-repeat,var(--bg);color:var(--text);font:19px/1.65 'Cormorant Garamond',Georgia,serif;min-height:100vh;display:flex;flex-direction:column}
 a{color:var(--gold);text-decoration:none}
